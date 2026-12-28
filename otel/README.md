@@ -61,9 +61,9 @@ traceID: 00477d7b56b757d0581328ef21d17271; spanID: 9d05e83c0c188a16; isSampled: 
 
 This project uses the following dependencies:
 
-- [Gin](https://github.com/gin-gonic/gin) v1.10.0: A web framework written in Go.
-- [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go) v1.35.0: A set of APIs, libraries, agents, and instrumentation to provide observability.
-- [OTEL Gin Middleware](https://github.com/open-telemetry/opentelemetry-go-contrib/tree/main/instrumentation/github.com/gin-gonic/gin/otelgin) v0.60.0: Middleware for integrating OTEL with Gin.
+- [Gin](https://github.com/gin-gonic/gin): A web framework written in Go.
+- [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go): A set of APIs, libraries, agents, and instrumentation to provide observability.
+- [OTEL Gin Middleware](https://github.com/open-telemetry/opentelemetry-go-contrib/tree/main/instrumentation/github.com/gin-gonic/gin/otelgin): Middleware for integrating OTEL with Gin.
 
 ## Configuration
 

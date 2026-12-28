@@ -3,7 +3,7 @@ module github.com/gin-gonic/examples/grpc/example1
 go 1.26.10
 
 require (
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.11
 )

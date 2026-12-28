@@ -3,7 +3,7 @@ module example
 go 1.26.10
 
 require (
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/gorilla/websocket v1.5.3
 )
 

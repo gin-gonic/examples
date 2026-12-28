@@ -1,0 +1,1 @@
+runtime: go126 # keep in sync with the Go version in go.mod
